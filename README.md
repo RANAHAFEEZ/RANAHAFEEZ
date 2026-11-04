@@ -56,7 +56,7 @@ I am a Qatar-based Senior Android Developer with **6+ years of experience** in d
 ---
 
 ## 🏆 Key Achievements
-* 📚 **100+ Android applications** successfully published and maintained on the Google Play Store.
+* 📚 **50+ Android applications** successfully published and maintained on the Google Play Store.
 * 🚀 **6+ years** of end-to-end SDLC management and production support experience.
 * 🌍 Worked with multiple **international clients** across finance, utilities, e-commerce, and custom mobile solutions.
 
